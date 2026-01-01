@@ -1,7 +1,7 @@
 **TUGAS PROJEK ALGORITMA PEMROGRAMAN**
 
 **DOSEN TEORI :**
-- Bu Wilis
+- Bu Wilis Kaswidjanti S.Si., M.Kom.
 
 **Anggota Kelompok:**
 1. David Ardi Pangestu
